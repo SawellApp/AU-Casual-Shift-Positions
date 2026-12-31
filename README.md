@@ -6,6 +6,8 @@ Casual roles mentioning shifts or rosters. Confirm shift availability, hours and
 
 [Search by employer or location](https://sawell.app/australia-casual-jobs?utm_source=github&utm_medium=list&utm_campaign=au-casual-shift-positions&utm_content=search) · [All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=au-casual-shift-positions)
 
+> 🔌 **Want more real-time jobs?** Connect the Sawell MCP server to search live openings from Claude, ChatGPT or another AI assistant. **[Setup guide →](https://github.com/SawellApp/.github/blob/main/MCP.md)** · Sawell membership required
+
 | Company | Role | Location | Schedule signal | Posted |
 | --- | --- | --- | --- | --- |
 | Hungry Jack’s | [Shift Supervisor Casual Armidale](https://sawell.app/jobs/shift-supervisor-casual-armidale-at-hungry-jack-s-cj_bc85ac73a2897ffe53c7f36b643b7f8a67bed95a?utm_source=github&utm_medium=list&utm_campaign=au-casual-shift-positions) | Armidale | Shifts | 2026-12-26 |
